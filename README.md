@@ -46,6 +46,7 @@ bu depo. Yani yalnız `.ipynb` dosyasını alıp Kaggle'a atsan da eksiksiz çal
 | `part-1-bridge/` | ders 1'in anlatım haritası |
 | `part-2-attention-development/` | ders 2, 3 ve 4'ün anlatım haritaları |
 | `part-3-rope/` | ders 5 ve 6'nın anlatım haritaları |
+| `part-4-mixture-of-experts/` | ders 7'nin anlatım haritası |
 
 Anlatım haritaları **Excalidraw** dosyasıdır: sürükleyip bırakınca açılır, üstüne yazabilir,
 kendi notlarını ekleyebilirsin. Her bölümün haritası, o bölümün videosu yayımlandıkça
